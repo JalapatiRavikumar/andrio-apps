@@ -1,0 +1,13 @@
+# Editor / IDE workspace metadata
+.batlehub/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android / Gradle common artifacts
+*.iml
+.gradle/
+build/
+local.properties
